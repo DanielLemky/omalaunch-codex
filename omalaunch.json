@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "codex-agent",
+  "capability": "codex-agent",
+  "mode": "prefix",
+  "label": "Codex",
+  "prefixes": ["codex"],
+  "icon": "",
+  "iconFont": "omarchy",
+  "description": "Start new session",
+  "command": ["omarchy-launch-terminal", "codex", "--", "{prompt}"]
+}
