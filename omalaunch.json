@@ -8,5 +8,6 @@
   "icon": "",
   "iconFont": "omarchy",
   "description": "Start new session",
+  "requires": ["codex"],
   "command": ["omarchy-launch-terminal", "codex", "--", "{prompt}"]
 }
