@@ -28,7 +28,7 @@ This extension does not install dependencies automatically.
 ## Removal
 
 ```bash
-omarchy plugin remove daniellemky.omalaunch-codex
+omarchy plugin remove omalaunch.codex
 ```
 
 ## License

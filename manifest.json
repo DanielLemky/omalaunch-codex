@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "id": "daniellemky.omalaunch-codex",
+  "id": "omalaunch.codex",
   "name": "Omalaunch: Codex",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "author": "Daniel Lemky",
   "description": "Launch Codex prompts from Omalaunch",
   "kinds": ["extension"],
